@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'self'; worker-src 'self'">
+<meta name="theme-color" content="#fafbf9">
+<meta name="apple-mobile-web-app-title" content="日知">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="日知 · 随手记录，安排今天，回看自己的成长。">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+<link rel="stylesheet" href="./app.css">
+<title>日知 · 个人工作台</title>
+</head>
+<body>
+<noscript>请开启 JavaScript 后使用日知。</noscript>
+<div class="shade" data-act="menu"></div><aside id="side"></aside>
+<main><div id="warn" role="alert"></div><header class="top" id="top"></header><div id="page" class="page"></div></main>
+<dialog id="modal" aria-labelledby="dlgTitle"></dialog><input hidden type="file" id="upload" accept=".json,application/json"><div class="toast" role="status" id="toast"></div>
+<nav id="dock" aria-label="快捷导航"></nav>
+<script src="./app.js"></script>
+</body>
+</html>

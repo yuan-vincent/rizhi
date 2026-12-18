@@ -1,0 +1,15 @@
+*
+!.gitignore
+!.nojekyll
+!README.md
+!app.css
+!app.js
+!manifest.webmanifest
+!index.html
+!sw.js
+!icons/
+!icons/apple-touch-icon.png
+!icons/icon-192.png
+!icons/icon-512.png
+!icons/icon.svg
+
